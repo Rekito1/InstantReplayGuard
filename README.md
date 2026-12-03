@@ -1,3 +1,5 @@
+[اقرأ الشرح بالعربية (Arabic README)](README-Ar.md)
+
 # Instant Replay Guard
 
 Small Windows utility that notices when NVIDIA Instant Replay is off and asks NVIDIA App to enable it again after a short safety delay.
