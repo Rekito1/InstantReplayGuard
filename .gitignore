@@ -1,0 +1,6 @@
+*.log
+*.previous.log
+*.tmp
+__pycache__/
+.vs/
+obj/
